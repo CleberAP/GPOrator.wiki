@@ -1,10 +1,14 @@
 # Orator - um exemplo de seu uso com comandos básicos
 
-Para este tutorial você pode fazer o download da pasta 
+Para este tutorial você pode fazer o download da pasta **Tutorial_001_ORM Básica**, localizada neste repositório.  
+
 O arquivo "orator_main_001.py" é um script de algoritmo simples, escrito de forma estrutural.  
 Nele vamos testar, de forma básica, a conexão com um banco de dados sqlite3 denominado 'person.db' previamente criado (_disponibilizado no arquivo "Create_database_person.py" é um script simples e direto para criação de um banco de dados com SQLite3_).  
+
 O banco de dados utilizado pode estar, ou não, vazio.  
-Neste caso o banco de dados possui uma única tabela 'person' que possui os campos:
+
+O banco de dados possui uma única tabela 'person' que, como a tradução significa, está relacionado ao registro de pessoa.  
+Esta entidade possui os campos:
 - id INTEGER (autoincrement)
 - name VARCHAR(20)
 - last_name VARCHAR(30)
@@ -12,6 +16,7 @@ Neste caso o banco de dados possui uma única tabela 'person' que possui os camp
 - birth_date DATE
 
 Logo abaixo apresentaremos as etapas desenvolvidas no algoritmo.  
+
 Os métodos do script foram criados para que você manuseie com maior facilidade, interagindo de forma dinâmica e que, caso seja um iniciante, consiga relacioná-los às técnicas ensinadas na escola ou faculdade:  
 **1º.** importamos a biblioteca que realiza o gerenciamento;  
 **2º.** criamos a descrição da configuração de conexão do nosso banco de dados;  
@@ -37,4 +42,5 @@ FINAL. bloco de repetição para iteração neste script
 
 Espero que este material seja útil.
 
-Até o próximo.
+
+Até o próximo tutorial.
