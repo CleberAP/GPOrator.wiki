@@ -1,6 +1,6 @@
 **Bem-vindo ao wiki GPOrator!**
 
-Este repositório foi criado para demonstrar o uso do [Orator](https://orator-orm.com/?target=_blank) tanto para iniciantes quanto para desenvolvedores mais experientes em Python que ainda não conhecem esta ferramenta.  
+Este repositório foi criado para demonstrar o uso do [Orator](https://orator-orm.com/?target="_blank") tanto para iniciantes quanto para desenvolvedores mais experientes em Python que ainda não conhecem esta ferramenta.  
 Pretendemos associar o uso de diferentes técnicas empregadas não somente no mercado de trabalho, como também nas instituições de ensino em linguagem de programação.
 
 Para quem não conhece, Orator é um ActiveRecord ORM para Python, desenvolvido para proporcionar maior praticidade durante implementação utilizando a técnica de Object-relational mapping (Mapeamento objeto-relacional), ou simplesmente, ORM.
