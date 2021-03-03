@@ -47,14 +47,22 @@ _____
 > _No caso do bloco **MENU** as instruções exibem as opções na tela e, ao final, retornam o valor informado pelo usuário através da função input() inserida dentro da função int(). Esta última converte o valor do tipo string, texto, para um valor do tipo inteiro._  
 
 _____
-> _Provavelmente outras dúvidas irão surgir, mas serão sanadas com pesquisa e dedicação._  
-> _A comunidade é ativa, realize pesquisas pela Internet ou procure alguém com um pouco mais de esperiência._  
-_____
 
 Conforme o valor informado pelo usuário, nosso bloco **MENU** identifica a opção através de um bloco de estrutura condicional alinhada, no caso **if-elif** e chama a função específica.
+
+Cada um destas funções específicas cria um _script_ simulando um formulário para que o usuário visualize, insira, atualize ou delete registros na tabela "person" do banco de dados.
+Ao final do script de cada função é executada outra função que possui o método ORM implementado de forma básica para que você entenda sua construção e finalidade.  
+
+Nos próximos tutoriais apresentaremos outras formas de utilizar o Orator.
 
 -------  
 Espero que este material seja útil.
 
--------  
+ 
+
+_____
+> _Provavelmente outras dúvidas irão surgir, mas serão sanadas com pesquisa e dedicação._  
+> _A comunidade é ativa, realize pesquisas pela Internet ou procure alguém com um pouco mais de esperiência._  
+_____
+
 Até o próximo tutorial.
