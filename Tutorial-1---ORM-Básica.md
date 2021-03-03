@@ -35,12 +35,18 @@ Os métodos do script foram criados para que você manuseie com maior facilidade
 **8º.** método tipo 'formulário' para atualização do registro;  
 **9º.** método para deletar registro pelo id;  
 
+**FINAL.** bloco de repetição para iteração neste script
 
+O bloco **Final** (repetição com _while_) utiliza uma _flag_ nomeada como "executar_script".  
+Esta variável recebe um valor booleano True que é utilizado como sinalizador, como uma "bandeirada" (tradução de *flag*, do inglês para o português, é bandeira), indicando que este bloco será executado até que o usuário informe o valor de finalização exibido no bloco **MENU**.  
+Para exibir o _MENU_, em cada iteração do laço _while, foi criada uma variável que instância a função do bloco **MENU**.  
 
-FINAL. bloco de repetição para iteração neste script
+> **Se você está no início da programação e nunca viu funções e objetos instanciados, vamos tentar explicar.**
+> _Uma função é um conjunto de comandos que realiza uma tarefa desejada._
+> _No caso do bloco **MENU** as instruções exibem as opções na tela e, ao final, retornam o valor informado pelo usuário através da função input() inserida dentro da função int(). Esta última converte o valor do tipo string, texto, para um valor do tipo inteiro._
 
-
+-------  
 Espero que este material seja útil.
 
-
+-------  
 Até o próximo tutorial.
