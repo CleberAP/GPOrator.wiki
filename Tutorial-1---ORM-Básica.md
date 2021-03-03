@@ -17,23 +17,23 @@ Esta entidade possui os campos:
 
 Logo abaixo apresentaremos as etapas desenvolvidas no algoritmo.  
 
-Os métodos do script foram criados para que você manuseie com maior facilidade, interagindo de forma dinâmica e que, caso seja um iniciante, consiga relacioná-los às técnicas ensinadas na escola ou faculdade:  
+As funções do script foram criadas para que você manuseie com maior facilidade, interagindo de forma dinâmica e que, caso seja um iniciante, consiga relacioná-los às técnicas ensinadas na escola ou faculdade:  
 **1º.** importamos a biblioteca que realiza o gerenciamento;  
 **2º.** criamos a descrição da configuração de conexão do nosso banco de dados;  
 **3º.** instanciamos a classe do Orator responsável pelo gerenciamento do banco de dados;  
-**4º.** declarando os métodos que rodam as queries tipo;  
+**4º.** declarando as funções que rodam as queries tipo;  
 >- SELECT query
 >- INSERT query
 >- UPDATE query
->>- atualiza pelo id (Este método apresenta um tratamento para identificar quais campos serão atualizados.
+>>- atualiza pelo id (Esta função apresenta um tratamento para identificar quais campos serão atualizados.
 >- DELETE query
 >>- deleta o registro do id informado
 
-**5º.** declarando um método menu para auxiliar na iteração e teste dos métodos;  
-**6º.** um método tipo 'formulário', ou simplesmente, que apresenta os campos para inserção dos valores;  
+**5º.** declarando uma função menu para auxiliar na iteração e teste das outras funções;  
+**6º.** uma função que executa um tipo 'formulário', ou simplesmente, que apresenta os campos para inserção dos valores;  
 **7º.** exibe cada registro separadamente, como se fosse uma tabela;  
-**8º.** método tipo 'formulário' para atualização do registro;  
-**9º.** método para deletar registro pelo id;  
+**8º.** função tipo 'formulário' para atualização do registro;  
+**9º.** função para deletar registro pelo id;  
 
 **FINAL.** bloco de repetição para iteração neste script
 
@@ -41,9 +41,11 @@ O bloco **Final** (repetição com _while_) utiliza uma _flag_ nomeada como "exe
 Esta variável recebe um valor booleano True que é utilizado como sinalizador, como uma "bandeirada" (tradução de *flag*, do inglês para o português, é bandeira), indicando que este bloco será executado até que o usuário informe o valor de finalização exibido no bloco **MENU**.  
 Para exibir o _MENU_, em cada iteração do laço _while, foi criada uma variável que instância a função do bloco **MENU**.  
 
-> **Se você está no início da programação e nunca viu funções e objetos instanciados, vamos tentar explicar.**
-> _Uma função é um conjunto de comandos que realiza uma tarefa desejada._
-> _No caso do bloco **MENU** as instruções exibem as opções na tela e, ao final, retornam o valor informado pelo usuário através da função input() inserida dentro da função int(). Esta última converte o valor do tipo string, texto, para um valor do tipo inteiro._
+> **Se você está no início da programação e nunca viu funções e objetos instanciados, vamos tentar explicar.**  
+> _Uma função é um conjunto de comandos que realiza uma tarefa desejada._  
+> _No caso do bloco **MENU** as instruções exibem as opções na tela e, ao final, retornam o valor informado pelo usuário através da função input() inserida dentro da função int(). Esta última converte o valor do tipo string, texto, para um valor do tipo inteiro._  
+
+Conforme o valor informado pelo usuário, nosso bloco **MENU** identifica a opção através de um bloco de estrutura condicional alinhada, no caso **if-elif** e chama a função específica.
 
 -------  
 Espero que este material seja útil.
