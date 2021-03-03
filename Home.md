@@ -1,3 +1,4 @@
+markdown: kramdown
 **Bem-vindo ao wiki GPOrator!**
 
 Este repositório foi criado para demonstrar o uso do [Orator](https://orator-orm.com){target="_blank" rel="noopener"} tanto para iniciantes quanto para desenvolvedores mais experientes em Python que ainda não conhecem esta ferramenta.  
